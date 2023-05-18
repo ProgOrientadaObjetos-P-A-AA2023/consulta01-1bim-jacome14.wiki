@@ -17,4 +17,6 @@ Bahit, E. (24 de septiembre de 2020). Programación Orientada a Objetos. Obtenid
 DelftStack. (22 de enero de 2022). Constructores múltiples de Python. Obtenido de https://www.delftstack.com/es/howto/python/python-multiple-constructors/
 Programación Orientada a Objetos. (8 de marzo de 2021). Obtenido de https://aprendeconalf.es/docencia/python/manual/objetos/
 Pitón. (sf). Clases. Obtenido de https://docs.python.org/es/3/tutorial/classes.html
-https://1000marcas.net/wp-content/uploads/2020/11/Python-logo.png
+
+
+
